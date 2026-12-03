@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpkt4p1odj05d"]
+
+[ext_resource type="Texture2D" uid="uid://y3ndpd5bhsi3" path="res://graphics/objects/tree2.png" id="1_eahoq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bf1k0"]
+size = Vector2(10, 24)
+
+[node name="red_tree" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Tree2" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(107, 101)
+texture = ExtResource("1_eahoq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(107, 101)
+shape = SubResource("RectangleShape2D_bf1k0")
